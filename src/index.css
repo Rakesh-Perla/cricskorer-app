@@ -1,0 +1,134 @@
+
+.appname{
+    text-align: center;
+    font-size: 40px;
+  font-weight: bold;
+  font-family: 'Oswald', sans-serif;
+  background: linear-gradient(to right, #f5b404, #3b82f6, #22c55e, #010101);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.tossbutton{
+    width: 160px;
+    height: 35px;
+    font-size: 20px;
+}
+.radiobtn{
+    font-size: 20px;
+    margin: 10px;
+    padding: 10px;
+}
+
+
+
+
+
+
+.bg-container{
+    background-color: aliceblue;
+    margin: 0;
+    padding: 20px;
+    height: 100vh;
+    width: 100vw;
+    overflow: auto;
+}
+.matchstart-heading{
+    text-align: center;
+    color: rgb(20, 20, 160);
+    border: 3px solid rgb(95, 85, 85);
+    border-radius: 9px;
+}
+
+.vs{
+    color: rgb(148, 7, 7);
+    font-family: 'Poppins', sans-serif;
+    font-size: 25px;
+}
+
+.inputbox{
+    height: 30px;
+    width: 150px;
+    border: 2px solid rgb(98, 93, 93);
+    border-radius: 5px;
+    background-color: rgb(234, 234, 234);
+    text-align: center;
+    color: rgb(0, 0, 0);
+    font-weight: bold;
+    font-size: 18px;
+}
+button{
+    height: 60px;
+    width: 100px;
+    border-radius: 20px;
+    border: 3px solid rgb(117, 120, 117);
+    background-color: rgb(185, 244, 148);
+    color: rgb(0, 0, 0);
+    font-weight: 750;
+    font-size: 30px;
+    margin: 5px;
+}
+
+.zero {
+  background-color: #b2becf;
+}
+
+.one {
+  background-color: #659efa;
+}
+
+.two {
+  background-color: #06b6d4;
+}
+
+.three {
+  background-color: #a48adf;
+}
+
+.four {
+  background-color: #5bfe97;
+}
+
+.six {
+  background-color: #ebb75e;
+}
+
+/* Wicket */
+
+.wicket {
+  background-color: #df1f1f;
+}
+
+/* Wide */
+
+.wide {
+  background-color: #d5f8f4;
+}
+
+/* No Ball */
+
+.noball {
+  background-color: #d36b9f;
+}
+
+.completed-overs{
+    font-family: 'Montserrat', sans-serif;
+  font-size: 20px;
+  font-weight: 600;
+  color: #cf6508;
+  letter-spacing: 0.5px;
+  text-decoration: underline;
+}
+
+.start-scoring{
+    font-size: 18px;
+    width: 200px;
+    height: 40px;
+}
+
+.home{
+    background-color: #e2e2e2;
+    height: 35px;
+    font-size: 20px;
+    margin-bottom: -15px;
+}
